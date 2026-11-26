@@ -3,4 +3,6 @@
 /ai-catalog.json /well-known/ai-catalog.json 200
 /trips/* /trips/:splat/ 301
 /blog/* /blog/:splat/ 301
+/privacy /privacy/ 301
+/terms /terms/ 301
 /* /index.html 200

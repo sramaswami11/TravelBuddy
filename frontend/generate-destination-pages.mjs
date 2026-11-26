@@ -12,6 +12,9 @@ const BLOG_POSTS = {
   'las-vegas': 'las-vegas-7-day-trip-cost',
   'miami': 'miami-7-day-trip-cost',
   'new-york': 'new-york-7-day-trip-cost',
+  'chicago': 'chicago-7-day-trip-cost',
+  'orlando': 'orlando-7-day-trip-cost',
+  'los-angeles': 'los-angeles-7-day-trip-cost',
 };
 
 const BLOG_URLS = Object.values(BLOG_POSTS).map(s => `https://packednbooked.com/blog/${s}/`);
@@ -267,8 +270,8 @@ ${blogSlug ? `  <div class="blog-link-card">
 <footer>
   <div class="footer-brand">packed<span>N</span>booked</div>
   <div class="footer-links">
-    <a href="/privacy">Privacy Policy</a>
-    <a href="/terms">Terms of Use</a>
+    <a href="/privacy/">Privacy Policy</a>
+    <a href="/terms/">Terms of Use</a>
     <a href="mailto:hello@packednbooked.com">Contact</a>
   </div>
   <div class="footer-legal">&copy; ${new Date().getFullYear()} packedNbooked &nbsp;&middot;&nbsp; Some links on this site are affiliate links.</div>
